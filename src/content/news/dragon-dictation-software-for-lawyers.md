@@ -76,7 +76,7 @@ The practical differences for legal users:
 
 **No voice profile to manage.** Speech Recognition Cloud delivers solid accuracy from first use without a training session. You do not need to re-train if you reinstall Windows, switch machines, or get a new PC. For firms where IT staff have to manage Dragon profile reinstallation across lawyer laptops, this difference has a real administration cost attached to it.
 
-**Significantly cheaper entry point.** A professional-tier subscription is roughly 159 to 239 AUD per year (confirm current pricing at the point of purchase). Over a one-to-two year horizon, the cost difference versus a Dragon Professional 16 perpetual licence is substantial.
+**Significantly cheaper entry point.** A professional-tier subscription is roughly 159 to 299 AUD per year (confirm current pricing at the point of purchase). Over a one-to-two year horizon, the cost difference versus a Dragon Professional 16 perpetual licence is substantial.
 
 **Works in any Windows application.** Like Dragon, Speech Recognition Cloud types at the cursor position in any Windows app. There is no list of supported applications and no workaround required for applications Dragon does not have native integration with.
 

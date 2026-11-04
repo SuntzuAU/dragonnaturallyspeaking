@@ -73,7 +73,7 @@ Speech Recognition Cloud is a Windows application that uses cloud AI for transcr
 - **Professional** - higher accuracy and advanced AI features for business and professional users
 - **Medical** - secure, medical-vocabulary edition for clinicians
 
-The Professional tier sits in roughly the 159 to 239 AUD per year range. Pricing for all tiers should be confirmed on the product page at the point of purchase.
+The Professional tier sits in roughly the 159 to 299 AUD per year range. Pricing for all tiers should be confirmed on the product page at the point of purchase.
 
 <div style="background:#0d1b2a;border-radius:14px;padding:28px 32px;margin:40px 0;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;">
 <p style="margin:0;color:#cbd5e1;font-size:15px;max-width:520px;line-height:1.6;">Clinician after a secure, Australian-hosted medical speech-to-text option? Speech Recognition Cloud Medical is purpose-built for clinical vocabulary and workflow.</p>
@@ -83,7 +83,7 @@ The Professional tier sits in roughly the 159 to 239 AUD per year range. Pricing
 The comparison for most users is straightforward:
 
 - **Dragon Professional 16 perpetual**: approximately 994 AUD, one payment, own it forever, offline, Windows
-- **Speech Recognition Cloud Professional**: roughly 159 to 239 AUD per year, cloud-processed, Windows, free edition available to trial before committing
+- **Speech Recognition Cloud Professional**: roughly 159 to 299 AUD per year, cloud-processed, Windows, free edition available to trial before committing
 
 Over one year, Speech Recognition Cloud Professional is roughly a fifth to a quarter of the cost of a Dragon Professional 16 perpetual licence. You would need to stay on the same major Dragon version for four or five years without upgrading before the perpetual licence becomes the cheaper option.
 
@@ -129,7 +129,7 @@ For broader Dragon procurement across the range including enterprise and volume 
 
 - Dragon Professional 16 is a Windows desktop, perpetual-licence product at approximately 994 AUD
 - Right choice for offline work, security-sensitive environments, heavy macro users, and five-plus-year horizons
-- For most other users, Speech Recognition Cloud Professional at roughly 159 to 239 AUD per year is dramatically cheaper
+- For most other users, Speech Recognition Cloud Professional at roughly 159 to 299 AUD per year is dramatically cheaper
 - Both products are Windows - Mac users will need to look elsewhere
 - Speech Recognition Cloud has a free edition; Dragon Professional 16 has no free version
 - Upgrade pricing from older Dragon versions depends on exactly which version you are on - contact Voice Recognition Australia to check
