@@ -11,7 +11,7 @@ breakImage2Alt: "Legal professional dictating into a headset in a private law of
 context: "professional"
 section1Title: "Why Lawyers Use Dictation Software"
 section2Title: "Dragon Professional 16 vs Cloud Alternatives"
-imagesPending: true
+imagesPending: false
 heroAspectRatio: "16:9"
 breakAspectRatio1: "21:9"
 breakAspectRatio2: "21:9"
