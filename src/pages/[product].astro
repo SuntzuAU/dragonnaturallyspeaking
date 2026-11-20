@@ -38,6 +38,8 @@ const productSchema = product.ctaType === "buy" ? {
   "@type": "Product",
   "name": product.schemaName,
   "description": product.schemaDescription,
+  "image": imgSrc(product.heroImageKey) || `${site.domain}/logo.jpg`,
+  "url": `${site.domain}/${product.slug}`,
   "category": product.schemaCategory,
   "brand": { "@type": "Brand", "name": product.schemaBrand },
   "offers": {
