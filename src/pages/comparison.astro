@@ -3,6 +3,7 @@ import site from "../site.config.json";
 import ACForm from "../components/ACForm.astro";
 const c = site.colours;
 const year = new Date().getFullYear();
+const prod = (slug) => site.products.find(p => p.slug === slug);
 ---
 <!doctype html>
 <html lang="en">
@@ -165,10 +166,10 @@ const year = new Date().getFullYear();
                 <tr>
                   <td>Buy / Enquire</td>
                   <td><a href="https://www.voicerecognition.com.au/products/dragon-medical-one" target="_blank" rel="noopener" style="color:#0097a7;font-weight:700;font-size:12px">Free Trial</a></td>
-                  <td><a href="https://www.voicerecognition.com.au/collections/dragon-professional/products/dragon-professional-16-download" target="_blank" rel="noopener" style="color:#0097a7;font-weight:700;font-size:12px">Buy now</a></td>
-                  <td><a href="https://www.voicerecognition.com.au/products/dragon-professional-anywhere" target="_blank" rel="noopener" style="color:#0097a7;font-weight:700;font-size:12px">Enquire</a></td>
-                  <td><a href="/#final-cta" style="color:#0097a7;font-weight:700;font-size:12px">Enquire</a></td>
-                  <td><a href="https://www.voicerecognition.com.au/collections/dragon-professional/products/dragon-professional-16-educational-student" target="_blank" rel="noopener" style="color:#0097a7;font-weight:700;font-size:12px">Buy now</a></td>
+                  <td><a href={prod("dragon-professional-16").vraUrl} target="_blank" rel="noopener nofollow" style="color:#0097a7;font-weight:700;font-size:12px">Buy now</a></td>
+                  <td><a href="/dragon-professional-anywhere" style="color:#0097a7;font-weight:700;font-size:12px">No longer available - see alternatives</a></td>
+                  <td><a href="/dragon-legal" style="color:#0097a7;font-weight:700;font-size:12px">No longer available - see alternatives</a></td>
+                  <td><a href={prod("dragon-education").vraUrl} target="_blank" rel="noopener nofollow" style="color:#0097a7;font-weight:700;font-size:12px">Buy now</a></td>
                 </tr>
               </tbody>
             </table>

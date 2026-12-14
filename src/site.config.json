@@ -211,6 +211,12 @@
     },
     {
       "slug": "dragon-professional-anywhere",
+      "discontinued": true,
+      "discontinuedNote": "Dragon Professional Anywhere is no longer available. The alternative products are Dragon Professional 16 and Speech Recognition Cloud Professional.",
+      "alternatives": [
+        {"name": "Dragon Professional 16", "ctaText": "Buy Dragon Professional 16", "url": "https://www.voicerecognition.com.au/cart/add?id=44931726508278&quantity=1"},
+        {"name": "Speech Recognition Cloud Professional", "ctaText": "Buy Speech Recognition Cloud Professional", "url": "https://www.voicerecognition.com.au/cart/add?id=49057249329398&selling_plan=7323943158&quantity=1"}
+      ],
       "ctaType": "buy",
       "badge": "Cloud - Enterprise",
       "title": "Dragon Professional Anywhere",
@@ -222,7 +228,7 @@
       "schemaBrand": "Nuance / Microsoft",
       "schemaPriceCurrency": "AUD",
       "schemaPrice": "695",
-      "schemaAvailability": "https://schema.org/InStock",
+      "schemaAvailability": "https://schema.org/Discontinued",
       "headline": "Dragon Professional Anywhere - Cloud Speech Recognition for Enterprise",
       "subheadline": "Cloud-native speech recognition designed for enterprise and distributed teams. Always up to date, works in virtual desktop and Citrix environments, with centralised administration via Nuance Management Centre.",
       "price": "$695",
@@ -278,6 +284,12 @@
     },
     {
       "slug": "dragon-legal",
+      "discontinued": true,
+      "discontinuedNote": "Dragon Legal Anywhere is no longer available. The alternative products are Dragon Professional 16 and Speech Recognition Cloud Professional.",
+      "alternatives": [
+        {"name": "Dragon Professional 16", "ctaText": "Buy Dragon Professional 16", "url": "https://www.voicerecognition.com.au/cart/add?id=44931726508278&quantity=1"},
+        {"name": "Speech Recognition Cloud Professional", "ctaText": "Buy Speech Recognition Cloud Professional", "url": "https://www.voicerecognition.com.au/cart/add?id=49057249329398&selling_plan=7323943158&quantity=1"}
+      ],
       "ctaType": "buy",
       "badge": "Cloud - Legal Profession",
       "title": "Dragon Legal Anywhere",
@@ -289,7 +301,7 @@
       "schemaBrand": "Nuance / Microsoft",
       "schemaPriceCurrency": "AUD",
       "schemaPrice": "745",
-      "schemaAvailability": "https://schema.org/InStock",
+      "schemaAvailability": "https://schema.org/Discontinued",
       "headline": "Dragon Legal - Speech Recognition for Australian Law Firms",
       "subheadline": "Dragon Legal Anywhere is the cloud-based speech recognition platform built specifically for the legal profession. Built-in legal vocabulary covers court terminology, legislation, case law citations, and legal drafting conventions.",
       "price": "$745",

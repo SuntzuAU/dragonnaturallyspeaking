@@ -101,7 +101,7 @@ const breadcrumbSchema = {
     </style>
   </head>
   <body>
-    <header><div class="wrap"><div class="nav"><div class="logo"><a href="/"><img src="/logo.jpg" alt={site.siteName} onerror="this.style.display='none'" /></a></div><nav class="nav-links" aria-label="Primary">{site.navDropdown && (<div class="dropdown"><span class="dropdown-toggle">{site.navDropdown.label}<svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span><div class="dropdown-menu">{site.navDropdown.items?.map((item) => <a href={item.url}>{item.label}</a>)}</div></div>)}{site.navItems?.map((item) => <a href={item.url}>{item.label}</a>)}</nav><div class="nav-ctas">{product.ctaType === 'buy' ? <a class="btn btn-primary" href={product.vraUrl} target="_blank" rel="noopener">{product.ctaText}</a> : <a class="btn btn-primary" href="#cta">Get a Quote</a>}<button class="hamburger" aria-label="Open menu" onclick="var mn=this.closest('header').querySelector('.mobile-nav');mn.style.display=mn.style.display==='block'?'none':'block'"><span></span><span></span><span></span></button></div></div><nav class="mobile-nav" aria-label="Mobile"><a href="/">Home</a>{site.navDropdown?.items?.map((item) => <a href={item.url}>{item.label}</a>)}<a href="/comparison">Comparison</a><a href="/news">News</a></nav></div></header>
+    <header><div class="wrap"><div class="nav"><div class="logo"><a href="/"><img src="/logo.jpg" alt={site.siteName} onerror="this.style.display='none'" /></a></div><nav class="nav-links" aria-label="Primary">{site.navDropdown && (<div class="dropdown"><span class="dropdown-toggle">{site.navDropdown.label}<svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span><div class="dropdown-menu">{site.navDropdown.items?.map((item) => <a href={item.url}>{item.label}</a>)}</div></div>)}{site.navItems?.map((item) => <a href={item.url}>{item.label}</a>)}</nav><div class="nav-ctas">{product.discontinued ? <a class="btn btn-primary" href="#cta">Contact Us</a> : product.ctaType === 'buy' ? <a class="btn btn-primary" href={product.vraUrl} target="_blank" rel="noopener">{product.ctaText}</a> : <a class="btn btn-primary" href="#cta">Get a Quote</a>}<button class="hamburger" aria-label="Open menu" onclick="var mn=this.closest('header').querySelector('.mobile-nav');mn.style.display=mn.style.display==='block'?'none':'block'"><span></span><span></span><span></span></button></div></div><nav class="mobile-nav" aria-label="Mobile"><a href="/">Home</a>{site.navDropdown?.items?.map((item) => <a href={item.url}>{item.label}</a>)}<a href="/comparison">Comparison</a><a href="/news">News</a></nav></div></header>
 
     <main>
       <section class="product-hero">
@@ -115,9 +115,24 @@ const breadcrumbSchema = {
                 ? product.subheadline + ' Full Australian product detail, pricing options and trial access: <a href="https://dragonmedicalone.au" style="color:#0097a7;font-weight:600;text-decoration:underline">Dragon Medical One Australia</a>.'
                 : product.subheadline
               } />
-              <div class="price-display">{product.price}</div>
-              <div class="price-note">{product.priceNote}</div>
-              {product.ctaType === 'buy' ? (
+              {product.discontinued ? (
+                <div class="price-display" style="font-size:26px">No longer available</div>
+              ) : (
+                <div class="price-display">{product.price}</div>
+              )}
+              {product.discontinued ? (
+                <div class="price-note" style="font-size:14px;color:#334155">{product.discontinuedNote}</div>
+              ) : (
+                <div class="price-note">{product.priceNote}</div>
+              )}
+              {product.discontinued ? (
+                <div class="buy-actions">
+                  {product.alternatives.map(a => (
+                    <a class="btn btn-primary btn-lg" href={a.url} target="_blank" rel="noopener nofollow" style="white-space:normal;text-align:center">{a.ctaText} &rarr;</a>
+                  ))}
+                  <a class="btn btn-lg" href="#cta" style="border-color:#cbd5e1;color:#334155">Contact Us</a>
+                </div>
+              ) : product.ctaType === 'buy' ? (
                 <div class="buy-actions">
                   <a class="btn btn-primary btn-lg" href={product.vraUrl} target="_blank" rel="noopener">{product.ctaText} &rarr;</a>
                   <a class="btn btn-lg" href="#cta" style="border-color:#cbd5e1;color:#334155">Contact Us</a>

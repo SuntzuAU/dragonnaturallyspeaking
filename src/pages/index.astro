@@ -17,6 +17,11 @@ function imgAlt(key) {
 
 const c = site.colours;
 const formId = site.form.id;
+const prod = (slug) => site.products.find(p => p.slug === slug);
+const dp16 = prod("dragon-professional-16");
+const edu = prod("dragon-education");
+const dpa = prod("dragon-professional-anywhere");
+const legal = prod("dragon-legal");
 
 // --- Schema markup ---
 const faqSchema = {
@@ -393,15 +398,15 @@ const webSiteSchema = {
                 <li>Install on up to 2 PCs</li>
               </ul>
               <div class="pricing-btns">
-                <a class="btn btn-primary" href="https://www.voicerecognition.com.au/collections/dragon-professional/products/dragon-professional-16-download" target="_blank" rel="noopener">Buy now</a>
+                <a class="btn btn-primary" href={dp16.vraUrl} target="_blank" rel="noopener nofollow">Buy now</a>
                 <a class="btn btn-secondary" href="/dragon-professional-16">Learn more</a>
               </div>
             </div>
             <div class="pricing-card">
               <div class="pricing-name">Dragon Anywhere</div>
               <div class="pricing-platform">Cloud - subscription</div>
-              <div class="pricing-price-text">Contact us</div>
-              <div class="pricing-note">Per user per year</div>
+              <div class="pricing-price-text">No longer available</div>
+              <div class="pricing-note">Alternatives: Dragon Professional 16 or Speech Recognition Cloud Professional</div>
               <ul class="pricing-features">
                 <li>Cloud-based, always updated</li>
                 <li>Virtual desktop and Citrix</li>
@@ -409,15 +414,15 @@ const webSiteSchema = {
                 <li>Mobile app included</li>
               </ul>
               <div class="pricing-btns">
-                <a class="btn btn-primary" href="https://www.voicerecognition.com.au/products/dragon-professional-anywhere" target="_blank" rel="noopener">Buy now</a>
+                {dpa.alternatives.map(a => (<a class="btn btn-primary" href={a.url} target="_blank" rel="noopener nofollow" style="white-space:normal">{a.ctaText}</a>))}
                 <a class="btn btn-secondary" href="/dragon-professional-anywhere">Learn more</a>
               </div>
             </div>
             <div class="pricing-card">
               <div class="pricing-name">Dragon Legal</div>
               <div class="pricing-platform">Cloud - subscription</div>
-              <div class="pricing-price-text">Contact us</div>
-              <div class="pricing-note">Legal vocabulary built in</div>
+              <div class="pricing-price-text">No longer available</div>
+              <div class="pricing-note">Alternatives: Dragon Professional 16 or Speech Recognition Cloud Professional</div>
               <ul class="pricing-features">
                 <li>Legal terminology</li>
                 <li>Cloud-based</li>
@@ -425,7 +430,7 @@ const webSiteSchema = {
                 <li>Centralised admin</li>
               </ul>
               <div class="pricing-btns">
-                <a class="btn btn-primary" href="https://www.voicerecognition.com.au/products/dragon-legal-anywhere" target="_blank" rel="noopener">Buy now</a>
+                {legal.alternatives.map(a => (<a class="btn btn-primary" href={a.url} target="_blank" rel="noopener nofollow" style="white-space:normal">{a.ctaText}</a>))}
                 <a class="btn btn-secondary" href="/dragon-legal">Learn more</a>
               </div>
             </div>
@@ -441,7 +446,7 @@ const webSiteSchema = {
                 <li>Own it forever</li>
               </ul>
               <div class="pricing-btns">
-                <a class="btn btn-primary" href="https://www.voicerecognition.com.au/collections/dragon-professional/products/dragon-professional-16-educational-student" target="_blank" rel="noopener">Buy now</a>
+                <a class="btn btn-primary" href={edu.vraUrl} target="_blank" rel="noopener nofollow">Buy now</a>
                 <a class="btn btn-secondary" href="/dragon-education">Learn more</a>
               </div>
             </div>
